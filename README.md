@@ -1,4 +1,4 @@
-## Hi there 👋c ...!!  
+## Hi there ...!!  
 
 <!--
 **rishabh6866/rishabh6866** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
